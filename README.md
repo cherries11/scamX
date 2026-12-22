@@ -151,7 +151,3 @@ https://github.com/user-attachments/assets/4e3f060d-f5eb-46fb-8fa2-41c25ca62db4
 
 ---
 
-## Author
-
-Calum — BSc in Computer Science, SETU  
-Final Year Project, 2025–2026
