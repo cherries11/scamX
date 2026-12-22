@@ -102,7 +102,7 @@ app/src/main/java/org/setu/scamdetector/
 ---
 
 ## Demo
-
+this demo is recorded in the android studio emulator
 
 https://github.com/user-attachments/assets/4e3f060d-f5eb-46fb-8fa2-41c25ca62db4
 
