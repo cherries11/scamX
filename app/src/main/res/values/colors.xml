@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#FFFFFF</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#C62828</color>
+    <color name="redPrimary">#C62828</color>
+    <color name="redPrimaryDark">#8E0000</color>
+    <color name="redAccent">#FF5252</color>
+    <color name="darkBackground">#121212</color>
+    <color name="darkSurface">#1E1E1E</color>
+    <color name="darkCard">#2A2A2A</color>
+    <color name="textLight">#FFFFFF</color>
+    <color name="textMuted">#AAAAAA</color>
+    <color name="safeGreen">#2E7D32</color>
+    <color name="backgroundLight">#FFF5F5</color>
+    <color name="drawerBackground">#FFFFFF</color>
+    <color name="surfaceWhite">#FFFFFF</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+</resources>

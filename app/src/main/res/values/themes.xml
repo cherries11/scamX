@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ScamDetector" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/redPrimary</item>
+        <item name="colorPrimaryVariant">@color/redPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/backgroundLight</item>
+        <item name="android:statusBarColor">@color/redPrimaryDark</item>
+    </style>
+
+    <style name="Theme.ScamDetector" parent="Base.Theme.ScamDetector" />
+
+    <!--
+        Accessible theme - follows WCAG contrast ratio 4.5:1 and
+        WCAG 1.4.4 (text resize) by using larger text and pure black on white.
+    -->
+    <style name="Theme.ScamDetector.Accessible" parent="Base.Theme.ScamDetector">
+        <!-- pure white background for maximum contrast (WCAG 1.4.3) -->
+        <item name="android:windowBackground">#FFFFFF</item>
+        <!-- larger text size (WCAG 1.4.4) -->
+        <item name="android:textSize">18sp</item>
+        <!-- pure black text for maximum contrast (WCAG 1.4.3) -->
+        <item name="android:textColor">#000000</item>
+        <!-- dark blue toolbar so accessible mode is visually obvious -->
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorPrimaryVariant">#000051</item>
+        <item name="android:statusBarColor">#000051</item>
+    </style>
+</resources>

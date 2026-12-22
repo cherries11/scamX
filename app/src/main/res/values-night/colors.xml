@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="backgroundLight">#121212</color>
+    <color name="surfaceWhite">#1E1E1E</color>
+    <color name="textPrimary">#EEEEEE</color>
+    <color name="textSecondary">#AAAAAA</color>
+    <color name="textMuted">#777777</color>
+    <color name="white">#EEEEEE</color>
+    <color name="drawerBackground">#1E1E1E</color>
+    <color name="redPrimary">#8B1A1A</color>
+    <color name="redPrimaryDark">#5C0000</color>
+</resources>
