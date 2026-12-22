@@ -101,6 +101,12 @@ app/src/main/java/org/setu/scamdetector/
 
 ---
 
+## Demo
+
+
+https://github.com/user-attachments/assets/4e3f060d-f5eb-46fb-8fa2-41c25ca62db4
+
+
 ## Screenshots
 ### HomeScreen
 <img width="420" height="885" alt="image" src="https://github.com/user-attachments/assets/fcdb9499-62e7-408f-89a6-56a8ae0f408f" />
